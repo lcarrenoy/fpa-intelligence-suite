@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+venv/
+.venv/
+node_modules/
+.DS_Store
+*.log
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.ipynb_checkpoints/
+dist/
+build/
